@@ -104,10 +104,10 @@
   },
   {
    "@type": "Question",
-   "name": "登録情報・口座を変更したいです。",
+   "name": "登録した口座を変更したい・あとから口座を登録したいです。",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "お名前（フルネーム）と共に、登録・変更をしたい旨をLINEにてご連絡ください。"
+    "text": "口座の変更・追加は、新規登録と同じフォームで受け付けています。新規登録フォームにアクセスしていただき、口座情報を含むすべての項目をご記入の上、送信をお願いいたします。お名前とメールアドレスは、最初にご登録いただいたときと同じものをご入力ください。同じお名前・メールアドレスで送信いただくと、口座情報が新しいものに切り替わります。"
    }
   },
   {
@@ -243,6 +243,11 @@
     section.cat h2{font-size:22px; margin:-20px -16px 16px; padding:16px 16px 12px}
     .chips{overflow-x:auto; flex-wrap:nowrap; width:100%; padding-bottom:2px}
   }
+  .point{background:var(--accent-soft); border-radius:10px; padding:12px 16px; margin:8px 0 10px}
+  .point .point-title{font-weight:700; color:var(--accent-text); margin:0 0 4px}
+  .point p{margin:0 0 4px}
+  .btn{display:inline-flex; align-items:center; gap:8px; margin-top:6px; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:15px; padding:10px 22px; border-radius:999px; box-shadow:0 3px 10px rgba(226,89,42,.25); transition:background .15s, transform .15s}
+  .btn:hover{background:var(--accent-text); transform:translateY(-1px)}
   .linebtn{display:inline-flex; align-items:center; gap:8px; background:#06c755; color:#fff !important; text-decoration:none; font-weight:700; border-radius:999px; padding:11px 22px; font-size:15px; margin-top:10px; box-shadow:0 3px 10px rgba(6,199,85,.25)}
   .linebtn:hover{background:#05b34c}
   .hero .linebtn{margin-top:12px}
@@ -383,9 +388,15 @@
     <h2><span class="num">02</span>登録情報について</h2>
 
     <article class="qa" id="q11">
-      <h4><span class="q">Q</span><span>登録情報・口座を変更したいです。</span></h4>
+      <h4><span class="q">Q</span><span>登録した口座を変更したい・あとから口座を登録したいです。</span></h4>
       <div class="ans"><span class="a">A</span><div class="body">
-        <p>お名前（フルネーム）と共に、登録・変更をしたい旨をLINEにてご連絡ください。</p>
+        <p>口座の変更・追加は、新規登録と同じフォームで受け付けています。</p>
+        <p>下記より新規登録フォームにアクセスしていただき、口座情報を含むすべての項目をご記入の上、送信をお願いいたします。</p>
+        <div class="point">
+          <p class="point-title">ご記入のときのお願い</p>
+          <p><strong>お名前とメールアドレスは、最初にご登録いただいたときと同じもの</strong>をご入力ください。同じお名前・メールアドレスで送信いただくと、口座情報が新しいものに切り替わります。</p>
+        </div>
+        <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScWriw2tQcFoAHPSYJcQfIOYaQzbtreCz_mmnWl54WawE0HcQ/viewform?usp=dialog" target="_blank" rel="noopener">登録フォームを開く<span aria-hidden="true">→</span></a></p>
       </div></div>
     </article>
 
